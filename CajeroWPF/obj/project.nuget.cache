@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "NvFkg+POpoY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\CajeroWPF\\CajeroWPF.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jorge Luis\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512"
+  ],
+  "logs": []
+}

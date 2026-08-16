@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "fgeCMxLqnAk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\AdministradorWPF\\AdministradorWPF.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jorge Luis\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512"
+  ],
+  "logs": []
+}

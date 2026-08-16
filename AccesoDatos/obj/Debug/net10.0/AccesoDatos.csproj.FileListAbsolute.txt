@@ -1,0 +1,17 @@
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\bin\Debug\net10.0\AccesoDatos.deps.json
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\bin\Debug\net10.0\AccesoDatos.runtimeconfig.json
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\bin\Debug\net10.0\AccesoDatos.dll
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\bin\Debug\net10.0\AccesoDatos.pdb
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\bin\Debug\net10.0\BibliotecaCompartida.dll
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\bin\Debug\net10.0\BibliotecaCompartida.pdb
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDatos.csproj.AssemblyReference.cache
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDatos.AssemblyInfoInputs.cache
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDatos.AssemblyInfo.cs
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDatos.csproj.CoreCompileInputs.cache
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDa.B2719C34.Up2Date
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDatos.dll
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\refint\AccesoDatos.dll
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDatos.pdb
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\AccesoDatos.genruntimeconfig.cache
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\AccesoDatos\obj\Debug\net10.0\ref\AccesoDatos.dll

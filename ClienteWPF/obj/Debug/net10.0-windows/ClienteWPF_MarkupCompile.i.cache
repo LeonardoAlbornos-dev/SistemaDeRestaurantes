@@ -1,0 +1,20 @@
+﻿ClienteWPF
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\ClienteWPF\obj\Debug\net10.0-windows\
+ClienteWPF
+none
+false
+TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\Jorge Luis\source\repos\SistemaRestaurante\ClienteWPF\App.xaml
+4-950231819
+
+14-1589735223
+209-191855231
+MainWindow.xaml;Views\MesaInicioView.xaml;Views\MesaView.xaml;Views\SucursalSelectionView.xaml;
+
+True
+

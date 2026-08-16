@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="AccesoDatos/AccesoDatos.csproj" />
+  <Project Path="AdministradorWPF/AdministradorWPF.csproj" />
+  <Project Path="BibliotecaCompartida/BibliotecaCompartida.csproj" />
+  <Project Path="CajeroWPF/CajeroWPF.csproj" />
+  <Project Path="ClienteWPF/ClienteWPF.csproj" />
+  <Project Path="CocinaWPF/CocinaWPF.csproj" />
+  <Project Path="ServidorCentral/ServidorCentral.csproj" />
+</Solution>

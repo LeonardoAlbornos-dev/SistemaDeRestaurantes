@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09D1A21C-11FE-DCFA-033B-A00712E6CE8C}|ServidorCentral\\ServidorCentral.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\servidorcentral\\servidorcentral.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09D1A21C-11FE-DCFA-033B-A00712E6CE8C}|ServidorCentral\\ServidorCentral.csproj|solutionrelative:servidorcentral\\servidorcentral.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\bibliotecacompartida\\config\\serverconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|solutionrelative:bibliotecacompartida\\config\\serverconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93887B96-817E-25FC-ED08-B47D38CE8244}|ClienteWPF\\ClienteWPF.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\clientewpf\\clientewpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{93887B96-817E-25FC-ED08-B47D38CE8244}|ClienteWPF\\ClienteWPF.csproj|solutionrelative:clientewpf\\clientewpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\bibliotecacompartida\\services\\sesionactual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|solutionrelative:bibliotecacompartida\\services\\sesionactual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\bibliotecacompartida\\services\\sockethelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|solutionrelative:bibliotecacompartida\\services\\sockethelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\bibliotecacompartida\\services\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|solutionrelative:bibliotecacompartida\\services\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\bibliotecacompartida\\network\\tiposmensaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|solutionrelative:bibliotecacompartida\\network\\tiposmensaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\bibliotecacompartida\\network\\mensajesocket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584EB77-4033-9EFC-1238-15609AB11099}|BibliotecaCompartida\\BibliotecaCompartida.csproj|solutionrelative:bibliotecacompartida\\network\\mensajesocket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F18B9D-9FEA-F1DE-E021-18322135695F}|CajeroWPF\\CajeroWPF.csproj|c:\\users\\jorge luis\\source\\repos\\sistemarestaurante\\cajerowpf\\viewmodels\\cajeroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F18B9D-9FEA-F1DE-E021-18322135695F}|CajeroWPF\\CajeroWPF.csproj|solutionrelative:cajerowpf\\viewmodels\\cajeroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServerConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Config\\ServerConfig.cs",
+              "RelativeDocumentMoniker": "BibliotecaCompartida\\Config\\ServerConfig.cs",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Config\\ServerConfig.cs",
+              "RelativeToolTip": "BibliotecaCompartida\\Config\\ServerConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T15:21:49.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SocketHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Services\\SocketHelper.cs",
+              "RelativeDocumentMoniker": "BibliotecaCompartida\\Services\\SocketHelper.cs",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Services\\SocketHelper.cs",
+              "RelativeToolTip": "BibliotecaCompartida\\Services\\SocketHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:14:24.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SesionActual.cs",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Services\\SesionActual.cs",
+              "RelativeDocumentMoniker": "BibliotecaCompartida\\Services\\SesionActual.cs",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Services\\SesionActual.cs",
+              "RelativeToolTip": "BibliotecaCompartida\\Services\\SesionActual.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:14:21.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServidorCentral.csproj",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\ServidorCentral\\ServidorCentral.csproj",
+              "RelativeDocumentMoniker": "ServidorCentral\\ServidorCentral.csproj",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\ServidorCentral\\ServidorCentral.csproj",
+              "RelativeToolTip": "ServidorCentral\\ServidorCentral.csproj",
+              "ViewState": "AgIAAAIAAAAQ14Zp7oInwA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-18T18:47:29.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteWPF.csproj",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\ClienteWPF\\ClienteWPF.csproj",
+              "RelativeDocumentMoniker": "ClienteWPF\\ClienteWPF.csproj",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\ClienteWPF\\ClienteWPF.csproj",
+              "RelativeToolTip": "ClienteWPF\\ClienteWPF.csproj",
+              "ViewState": "AgIAABEAAABgH1Ade+siwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-18T01:35:53.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Services\\AuthHelper.cs",
+              "RelativeDocumentMoniker": "BibliotecaCompartida\\Services\\AuthHelper.cs",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Services\\AuthHelper.cs",
+              "RelativeToolTip": "BibliotecaCompartida\\Services\\AuthHelper.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:14:17.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TiposMensaje.cs",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Network\\TiposMensaje.cs",
+              "RelativeDocumentMoniker": "BibliotecaCompartida\\Network\\TiposMensaje.cs",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Network\\TiposMensaje.cs",
+              "RelativeToolTip": "BibliotecaCompartida\\Network\\TiposMensaje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:13:54.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MensajeSocket.cs",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Network\\MensajeSocket.cs",
+              "RelativeDocumentMoniker": "BibliotecaCompartida\\Network\\MensajeSocket.cs",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\BibliotecaCompartida\\Network\\MensajeSocket.cs",
+              "RelativeToolTip": "BibliotecaCompartida\\Network\\MensajeSocket.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:13:52.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CajeroViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\CajeroWPF\\ViewModels\\CajeroViewModel.cs",
+              "RelativeDocumentMoniker": "CajeroWPF\\ViewModels\\CajeroViewModel.cs",
+              "ToolTip": "C:\\Users\\Jorge Luis\\source\\repos\\SistemaRestaurante\\CajeroWPF\\ViewModels\\CajeroViewModel.cs",
+              "RelativeToolTip": "CajeroWPF\\ViewModels\\CajeroViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T20:13:23.83Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

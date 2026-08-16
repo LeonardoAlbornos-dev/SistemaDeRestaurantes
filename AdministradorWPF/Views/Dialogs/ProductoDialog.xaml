@@ -1,0 +1,37 @@
+<Window x:Class="AdministradorWPF.Views.Dialogs.ProductoDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Producto" SizeToContent="Height" Width="400"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Categoría" Margin="0,0,0,5"/>
+        <ComboBox Grid.Row="1" x:Name="cboCategoria"
+                  DisplayMemberPath="Nombre"
+                  SelectedValuePath="IdCategoria"
+                  Margin="0,0,0,12"/>
+        <TextBlock Grid.Row="2" Text="Nombre" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="3" x:Name="txtNombre" Margin="0,0,0,12"/>
+        <StackPanel Grid.Row="4">
+            <TextBlock Text="Descripción" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtDescripcion" MinHeight="72" Margin="0,0,0,12"
+                     TextWrapping="Wrap" AcceptsReturn="True"
+                     VerticalContentAlignment="Top"/>
+            <TextBlock Text="Precio" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtPrecio" Margin="0,0,0,12"/>
+            <CheckBox x:Name="chkActivo" Content="Activo" IsChecked="True"/>
+        </StackPanel>
+        <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Guardar" Style="{StaticResource PrimaryButton}" Width="80" Margin="0,0,8,0" Click="Guardar_Click"/>
+            <Button Content="Cancelar" Style="{StaticResource SecondaryButton}" Width="80" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>

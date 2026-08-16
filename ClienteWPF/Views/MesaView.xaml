@@ -1,0 +1,237 @@
+<Window x:Class="ClienteWPF.Views.MesaView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mesa - Sistema Restaurante"
+        Height="750"
+        Width="1100"
+        MinHeight="600"
+        MinWidth="900"
+        WindowStartupLocation="CenterScreen"
+        Loaded="Window_Loaded">
+
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Margin="0,0,0,12">
+            <StackPanel>
+                <TextBlock Text="MENÚ DE MESA"
+                           Style="{StaticResource PageTitle}"/>
+                <TextBlock Style="{StaticResource PageSubtitle}">
+                    <Run Text="Mesa"/>
+                    <Run Text="{Binding NumeroMesa, Mode=OneWay}" FontWeight="Bold"/>
+                    <Run Text=" — Seleccione productos y envíe el pedido a caja"/>
+                </TextBlock>
+            </StackPanel>
+        </Grid>
+
+        <Border Grid.Row="1"
+                Margin="0,0,0,12"
+                Padding="12,8"
+                CornerRadius="6"
+                Background="{StaticResource SurfaceBrush}"
+                BorderBrush="{StaticResource PrimaryBrush}"
+                BorderThickness="1">
+            <TextBlock FontSize="14">
+                <Run Text="Mesa:" FontWeight="SemiBold"/>
+                <Run Text="{Binding NumeroMesa, Mode=OneWay}"/>
+                <Run Text="  |  Subtotal cuenta:" FontWeight="SemiBold"/>
+                <Run Text="{Binding SubTotalCuenta, StringFormat=C2, Mode=OneWay}"/>
+            </TextBlock>
+        </Border>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="160"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="16"/>
+                <ColumnDefinition Width="300"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" Style="{StaticResource Card}">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top"
+                               Text="CATEGORÍAS"
+                               FontWeight="Bold"
+                               Margin="0,0,0,8"/>
+                    <ListBox ItemsSource="{Binding Categorias}"
+                             SelectedItem="{Binding CategoriaSeleccionada}"
+                             BorderThickness="0">
+                        <ListBox.ItemContainerStyle>
+                            <Style TargetType="ListBoxItem">
+                                <Setter Property="Padding" Value="8,10"/>
+                                <Setter Property="FontSize" Value="14"/>
+                            </Style>
+                        </ListBox.ItemContainerStyle>
+                    </ListBox>
+                </DockPanel>
+            </Border>
+
+            <Border Grid.Column="1" Style="{StaticResource Card}">
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Top"
+                                Orientation="Horizontal"
+                                Margin="0,0,0,10">
+                        <TextBlock Text="MENÚ"
+                                   FontWeight="Bold"
+                                   FontSize="16"
+                                   VerticalAlignment="Center"/>
+                        <TextBlock Margin="16,0,0,0"
+                                   VerticalAlignment="Center"
+                                   Foreground="{StaticResource TextSecondaryBrush}"
+                                   FontSize="12"
+                                   Text="Toque + para agregar al carrito"/>
+                    </StackPanel>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <ItemsControl ItemsSource="{Binding ProductosFiltrados}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border BorderBrush="{StaticResource BorderBrush}"
+                                            BorderThickness="0,0,0,1"
+                                            Padding="8,12">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="80"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel Grid.Column="0">
+                                                <TextBlock Text="{Binding Nombre}"
+                                                           FontWeight="SemiBold"
+                                                           FontSize="15"/>
+                                                <TextBlock Text="{Binding Descripcion}"
+                                                           Foreground="{StaticResource TextSecondaryBrush}"
+                                                           FontSize="12"
+                                                           TextWrapping="Wrap"
+                                                           Margin="0,4,0,0"/>
+                                            </StackPanel>
+                                            <TextBlock Grid.Column="1"
+                                                       Text="{Binding Precio, StringFormat=C2}"
+                                                       FontWeight="Bold"
+                                                       FontSize="15"
+                                                       VerticalAlignment="Center"
+                                                       HorizontalAlignment="Right"
+                                                       Margin="0,0,12,0"/>
+                                            <Button Grid.Column="2"
+                                                    Content="+"
+                                                    Width="44"
+                                                    Height="44"
+                                                    FontSize="20"
+                                                    FontWeight="Bold"
+                                                    Style="{StaticResource SuccessButton}"
+                                                    Command="{Binding DataContext.AgregarProductoCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                                    CommandParameter="{Binding}"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </DockPanel>
+            </Border>
+
+            <Border Grid.Column="3" Style="{StaticResource Card}">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top"
+                               Text="MI PEDIDO"
+                               FontWeight="Bold"
+                               FontSize="16"
+                               Margin="0,0,0,8"/>
+
+                    <StackPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+                        <Grid Margin="0,0,0,8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="60"/>
+                            </Grid.ColumnDefinitions>
+                            <TextBox Grid.Column="0"
+                                     Text="{Binding NotasProducto, UpdateSourceTrigger=PropertyChanged}"
+                                     ToolTip="Notas (sin cebolla, etc.)"
+                                     Margin="0,0,8,0"/>
+                            <TextBox Grid.Column="1"
+                                     Text="{Binding CantidadAgregar, UpdateSourceTrigger=PropertyChanged}"
+                                     ToolTip="Cantidad"/>
+                        </Grid>
+                        <Button Content="Enviar a caja"
+                                Style="{StaticResource PrimaryButton}"
+                                Margin="0,0,0,8"
+                                Command="{Binding EnviarPedidoCommand}"/>
+                        <Button Content="Solicitar cuenta"
+                                Style="{StaticResource SecondaryButton}"
+                                Command="{Binding SolicitarCuentaCommand}"/>
+                    </StackPanel>
+
+                    <DataGrid ItemsSource="{Binding Carrito}"
+                              AutoGenerateColumns="False"
+                              IsReadOnly="True"
+                              HeadersVisibility="Column"
+                              GridLinesVisibility="Horizontal">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Ítem"
+                                                Binding="{Binding Nombre}"
+                                                Width="*"/>
+                            <DataGridTextColumn Header="Cant."
+                                                Binding="{Binding Cantidad}"
+                                                Width="45"/>
+                            <DataGridTextColumn Header="Total"
+                                                Binding="{Binding Subtotal, StringFormat=C2}"
+                                                Width="65"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </Border>
+        </Grid>
+
+        <Border Grid.Row="3"
+                Style="{StaticResource StatusBar}"
+                Visibility="{Binding MensajeEstado, Converter={StaticResource StringNotEmptyToVisibility}}">
+            <TextBlock Text="{Binding MensajeEstado}"
+                       TextWrapping="Wrap"
+                       FontSize="13"/>
+        </Border>
+
+        <Border Grid.Row="4"
+                Margin="0,12,0,0"
+                BorderBrush="{StaticResource BorderBrush}"
+                BorderThickness="1"
+                CornerRadius="6"
+                Padding="10"
+                MaxHeight="120">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Top"
+                            Orientation="Horizontal"
+                            Margin="0,0,0,6">
+                    <TextBlock Text="MI CUENTA"
+                               FontWeight="Bold"/>
+                    <Button Content="Actualizar"
+                            Style="{StaticResource SecondaryButton}"
+                            Margin="12,0,0,0"
+                            Padding="10,4"
+                            Command="{Binding ActualizarCuentaCommand}"/>
+                </StackPanel>
+                <DataGrid ItemsSource="{Binding MiCuenta}"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          HeadersVisibility="Column"
+                          MaxHeight="80">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Producto"
+                                            Binding="{Binding Producto}"
+                                            Width="*"/>
+                        <DataGridTextColumn Header="Cant."
+                                            Binding="{Binding Cantidad}"
+                                            Width="50"/>
+                        <DataGridTextColumn Header="Total"
+                                            Binding="{Binding Total, StringFormat=C2}"
+                                            Width="70"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>

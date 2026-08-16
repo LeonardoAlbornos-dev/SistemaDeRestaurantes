@@ -1,0 +1,17 @@
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida.csproj.AssemblyReference.cache
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida_MarkupCompile.cache
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\bin\Debug\net10.0-windows\UICompartida.deps.json
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\bin\Debug\net10.0-windows\UICompartida.dll
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\bin\Debug\net10.0-windows\UICompartida.pdb
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida_MarkupCompile.lref
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\Themes\RestaurantTheme.baml
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida.g.resources
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida.AssemblyInfoInputs.cache
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida.AssemblyInfo.cs
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida.csproj.CoreCompileInputs.cache
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida.dll
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\refint\UICompartida.dll
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\UICompartida.pdb
+c:\Users\Jorge Luis\source\repos\SistemaRestaurante\UICompartida\obj\Debug\net10.0-windows\ref\UICompartida.dll
